@@ -1,9 +1,9 @@
 cask "rawmakase" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.11.0"
-  sha256 arm:   "5ff63086e05e7b8d3a36560f91fec63d5cf95f44a31c6be7072d5115be24bfdb",
-         intel: "bbae48360109a82554f580bb30a89d560bf7e77f281cbe71500d92485ca0de9d"
+  version "0.12.0"
+  sha256 arm:   "592b61d9a44a272772a69523069a037566d16887aacd727fbd486882b1426246",
+         intel: "bb086641fbccf5987e4b58bee03c69a6a76d1cff91176567a275dcbbec540ed9"
 
   url "https://github.com/pch/rawmakase/releases/download/v#{version}/rawmakase-v#{version}-macos-#{arch}.dmg"
   name "RAWmakase"
